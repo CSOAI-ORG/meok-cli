@@ -18,7 +18,7 @@ meok = "meok_cli.cli:main"
 
 [project.urls]
 Homepage = "https://meok.ai"
-Verify = "https://proofof.ai/api/verify"
+Verify = "https://meok.ai"
 
 [tool.hatchling.build.targets.wheel]
 packages = ["meok_cli"]
